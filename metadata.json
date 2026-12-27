@@ -1,0 +1,6 @@
+{
+  "name": "TaskFlow AI",
+  "description": "Smart Daily Planner, Habit Tracker, and AI Productivity Coach powered by Gemini",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
